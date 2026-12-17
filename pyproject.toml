@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ticketmatch"
+version = "0.1.0"
+description = "Find duplicate support tickets, group incident spikes and suggest replies cited from past resolutions."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Nikhil Bhatt" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+ticketmatch = "ticketmatch.cli:main"
+
+[tool.setuptools]
+packages = ["ticketmatch"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
